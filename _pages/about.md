@@ -24,6 +24,8 @@ If you are interested, feel free to reach out to me by email: **zhouconghao AT x
 
 News
 ======
+* (12/2026)**[Award]** We received the IEEE Communications Society Leonard G. Abraham Paper Award! The award was formally presented at the IEEE Global Communications Conference (Globecom) 2026 in Macau S.A.R., China!
+* (11/2026)**[Service]** I am honored to serve as a Guest Editor for the special issue “[Convergence of Agentic Intelligence and Communication Networks](https://www.sciencedirect.com/special-issue/338804/special-issue-on-convergence-of-agentic-intelligence-and-communication-networks)” in the "Journal of Information and Intelligence". We welcome your best original work!!
 * (08/2026)**[Service]** I am honored to have been appointed to the Youth Editorial Board of "China Communications".  Welcome the submission of your best work!
 * (07/2026)**[Service]** I will serve as an Associate Editor of "IEEE Internet of Things Journal".  Welcome the submission of your best work!
 * (06/2026)**[Paper]** Our paper “Service Agent for User-centric QoE-aware Communication Service Provision in Mobile AR” has been accepted by SCIENCE CHINA Information Sciences.
